@@ -1,0 +1,33 @@
+<svg width="600" height="720" viewBox="0 0 600 720" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Shilela Masemola profile portrait placeholder</title>
+  <desc id="desc">A clean jade and white illustrated profile portrait placeholder for the physiotherapy portfolio.</desc>
+  <defs>
+    <linearGradient id="bg" x1="70" y1="40" x2="540" y2="680" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F7FBF9" />
+      <stop offset="1" stop-color="#DDF2EA" />
+    </linearGradient>
+    <linearGradient id="jade" x1="176" y1="106" x2="426" y2="606" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#2F8C73" />
+      <stop offset="1" stop-color="#103B31" />
+    </linearGradient>
+    <linearGradient id="skin" x1="209" y1="186" x2="385" y2="432" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F2D0BF" />
+      <stop offset="1" stop-color="#E6B8A3" />
+    </linearGradient>
+  </defs>
+  <rect x="28" y="28" width="544" height="664" rx="44" fill="url(#bg)" />
+  <circle cx="482" cy="118" r="58" fill="#E9F8F2" />
+  <circle cx="116" cy="598" r="66" fill="#E9F8F2" />
+  <path d="M138 506C180 438 249 404 300 404C351 404 420 438 462 506" stroke="url(#jade)" stroke-width="16" stroke-linecap="round" />
+  <path d="M170 176C170 126 212 86 262 86H338C388 86 430 126 430 176V238C430 297 383 346 324 346H276C217 346 170 297 170 238V176Z" fill="url(#skin)" />
+  <path d="M201 169C225 125 273 102 322 108C371 114 411 151 423 199C403 170 366 156 330 154C277 151 244 157 201 169Z" fill="#14322B" opacity="0.95" />
+  <path d="M215 188C215 174 226 163 240 163H360C374 163 385 174 385 188V239C385 299 337 347 277 347H324C264 347 215 299 215 239V188Z" fill="#14322B" opacity="0.92" />
+  <circle cx="261" cy="231" r="10" fill="#14322B" />
+  <circle cx="339" cy="231" r="10" fill="#14322B" />
+  <path d="M285 258C295 267 305 267 315 258" stroke="#14322B" stroke-width="7" stroke-linecap="round" />
+  <path d="M255 345C266 370 282 383 300 383C318 383 334 370 345 345" stroke="url(#jade)" stroke-width="14" stroke-linecap="round" />
+  <rect x="204" y="410" width="192" height="170" rx="42" fill="#FFFFFF" opacity="0.92" />
+  <path d="M228 548C238 503 268 474 300 474C332 474 362 503 372 548" fill="url(#jade)" opacity="0.16" />
+  <path d="M228 538C230 495 262 463 300 463C338 463 370 495 372 538" stroke="url(#jade)" stroke-width="12" stroke-linecap="round" />
+  <rect x="190" y="610" width="220" height="22" rx="11" fill="#2F8C73" opacity="0.2" />
+</svg>
